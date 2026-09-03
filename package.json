@@ -46,5 +46,12 @@
   },
   "prisma": {
     "seed": "npx -y tsx prisma/seed.ts"
+  },
+  "allowScripts": {
+    "@prisma/engines": true,
+    "esbuild": true,
+    "prisma": true,
+    "sharp": true,
+    "unrs-resolver": true
   }
 }
